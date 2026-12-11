@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**kundankumar-dev/kundankumar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Kundan Kumar 👋
 
-Here are some ideas to get you started:
+### Senior IT Professional | Data Engineering | Cloud & Application Integration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+IT professional with 21+ years of experience in enterprise application development, application integration, data management and technology delivery.
+
+I enjoy designing reusable solutions, modernising enterprise applications and exploring emerging technologies.
+
+## 🚀 Technical Expertise
+
+- **Programming:** C#, .NET, Python, SQL
+- **Data Engineering:** PySpark, ETL Frameworks, Data Transformation
+- **AWS:** Glue, S3, Lambda, Step Functions, EventBridge, CloudWatch
+- **Databases:** SQL Server, Snowflake, Amazon Athena
+- **Integration:** REST APIs, Enterprise Application Integration
+- **Tools:** Git, GitHub, Jira, Visual Studio Code
+
+## 🎯 Current Learning & Focus
+
+- Building reusable, configuration-driven PySpark ETL frameworks.
+- Exploring scalable AWS Data Engineering architectures.
+- Working with Snowflake data integration solutions.
+- Exploring AI-assisted development and automation tools.
+
+## 🏆 Certifications
+
+- Project Management Professional (PMP)
+- AWS Certified Cloud Practitioner
+
+## 💡 Professional Interests
+
+- Data Engineering & Analytics
+- Cloud Architecture
+- Enterprise Application Integration
+- Automation & AI-assisted Development
+- Software Engineering Best Practices
+
+## 🤝 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/ekundan
